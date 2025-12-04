@@ -1,0 +1,10 @@
+import random
+
+animals = ['dog', 'cat', 'rabbit', 'turtle', 'bird', 'snake']
+colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple']
+
+random_animal = random.choice(animals)
+random_color = random.choice(colors)
+
+print(f"The {random_animal} is {random_color}.")
+print(f"{random_color.capitalize()} is a nice color for a {random_animal}.")
